@@ -13,13 +13,13 @@ val pingwinKeyPassword = providers.gradleProperty("PINGWIN_KEY_PASSWORD")
 android {
     namespace = "com.pingwin.vpn"
     compileSdk {
-        version = release(37)
+        version = release(36)
     }
 
     defaultConfig {
         applicationId = "ru.asliddin.antivirus"
         minSdk = 29
-        targetSdk = 37
+        targetSdk = 36
         versionCode = 20
         versionName = "2.0"
 
